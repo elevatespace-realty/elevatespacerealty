@@ -1,0 +1,2916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate Space Realty — Luxury Real Estate in Bengaluru</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Raleway:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="Logo1.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-particles">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+        </div>
+        <div class="loader-logo">
+            <div class="loader-logo-ring-outer"></div>
+            <div class="loader-logo-ring-inner"></div>
+            <div class="loader-logo-ring-pulse"></div>
+            <div class="loader-logo-glow"></div>
+            <div class="loader-logo-glass">
+                <img src="Logo1.jpg" alt="Elevate Space Realty">
+            </div>
+        </div>
+        <div class="loader-brand">
+            <div class="loader-brand-name">Elevate Space</div>
+            <div class="loader-brand-tagline">Premium Realty</div>
+        </div>
+        <div class="loader-bar"></div>
+    </div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor" id="cursor"></div>
+
+    <!-- FLOATING GOLD PARTICLES -->
+    <canvas class="gold-particles-canvas" id="goldParticles"></canvas>
+
+    <!-- CURSOR TRAIL -->
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-logo">
+            <div class="nav-logo-icon">
+                <img src="Logo1.jpg" alt="Elevate Space Realty Logo">
+            </div>
+            <div class="nav-logo-text">
+                <span>ELEVATE SPACE</span>
+                <span>Premium Realty</span>
+            </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#interiors">Interiors</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+            <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="nav-contact">Schedule a Visit</a>
+
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- CARD STACK WRAPPER (perspective context for pile effect) -->
+    <div class="card-stack-wrapper">
+
+    <!-- HERO -->
+    <section class="hero snap-section" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-pattern"></div>
+        <div class="hero-particles">
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        </div>
+        <div class="hero-logo-showcase">
+            <div class="hero-logo-container">
+                <div class="logo-ring-outer"></div>
+                <div class="logo-ring-inner"></div>
+                <div class="logo-pulse-ring"></div>
+                <div class="logo-orbit-dot"></div>
+                <div class="logo-orbit-dot"></div>
+                <div class="logo-orbit-dot"></div>
+                <div class="logo-glass">
+                    <img src="Logo1.jpg" alt="Elevate Space Realty">
+                </div>
+                <div class="logo-brand-text">
+                    <span>Elevate Space Realty</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-gem"></i>
+                <span>Exclusive Bengaluru Estates</span>
+            </div>
+            <h1>
+                Where <em>Elegance</em><br>
+                Meets <span class="thin">Extraordinary</span><br>
+                Living
+            </h1>
+            <p class="hero-desc">
+                Discover handpicked residences across Bengaluru's most prestigious addresses —
+                curated for the discerning few who demand nothing less than <span class="typed-word" id="typedWord">perfection</span>.
+            </p>
+            <div class="hero-buttons">
+                <a href="#properties" class="btn btn-primary">
+                    Explore Collection
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    Private Consultation
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <div class="hero-stat-num">5+</div>
+                <div class="hero-stat-label">Years of Excellence</div>
+            </div>
+            <div class="hero-stat">
+                <div class="hero-stat-num">100+</div>
+                <div class="hero-stat-label">Properties Sold</div>
+            </div>
+            <div class="hero-stat">
+                <div class="hero-stat-num">98%</div>
+                <div class="hero-stat-label">Client Satisfaction</div>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="hero-scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US + OUR NETWORK (combined card) -->
+    <section class="why-choose snap-section">
+        <div class="why-choose-top">
+            <div class="container">
+                <div class="why-choose-header reveal">
+                    <div class="section-label">The Elevate Space Edge</div>
+                    <h2 class="section-title">Why Builders Choose Us</h2>
+                    <p class="section-subtitle">Numbers that speak louder than words — our track record is our strongest pitch.</p>
+                </div>
+
+                <div class="why-choose-grid">
+                    <div class="why-card reveal">
+                        <div class="why-card-icon">
+                            <i class="fas fa-city"></i>
+                        </div>
+                        <div class="why-card-stat">50+</div>
+                        <h3>Builder Partnerships</h3>
+                        <p>Trusted by Bengaluru's top developers and construction firms for premium sales.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-card-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="why-card-stat">500+</div>
+                        <h3>Happy Families Served</h3>
+                        <p>Helping families find their dream homes across luxury residential, commercial, and plotted developments.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-card-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div class="why-card-stat">24/7</div>
+                        <h3>Dedicated Support</h3>
+                        <p>Always-on assistance for builders, buyers, and NRI investors across time zones.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-card-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="why-card-stat">60 Days</div>
+                        <h3>Fast Closure</h3>
+                        <p>Our streamlined process ensures rapid deal closures without compromising on due diligence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Network marquee embedded at bottom -->
+        <div class="partners-marquee-inline">
+            <div class="partners-marquee-header">
+                <div class="section-label">Our Network</div>
+                <h3>Trusted by Leading Builders</h3>
+            </div>
+            <div class="marquee-track">
+                <div class="marquee-item">Prestige Group</div>
+                <div class="marquee-item">Brigade Group</div>
+                <div class="marquee-item">Sobha Limited</div>
+                <div class="marquee-item">Godrej Properties</div>
+                <div class="marquee-item">Durga Projects</div>
+                <div class="marquee-item">Puravankara</div>
+                <div class="marquee-item">Salarpuria Sattva</div>
+                <div class="marquee-item">Total Environment</div>
+                <div class="marquee-item">Embassy Group</div>
+                <div class="marquee-item">Prestige Group</div>
+                <div class="marquee-item">Brigade Group</div>
+                <div class="marquee-item">Sobha Limited</div>
+                <div class="marquee-item">Godrej Properties</div>
+                <div class="marquee-item">Durga Projects</div>
+                <div class="marquee-item">Puravankara</div>
+                <div class="marquee-item">Salarpuria Sattva</div>
+                <div class="marquee-item">Total Environment</div>
+                <div class="marquee-item">Embassy Group</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROPERTIES -->
+    <section class="properties snap-section" id="properties">
+        <div class="container">
+            <div class="properties-header reveal">
+                <div>
+                    <div class="section-label">Curated Collection</div>
+                    <h2 class="section-title">Featured Residences</h2>
+                    <p class="section-subtitle">A selection of India's most exceptional properties, each offering an unparalleled lifestyle experience.</p>
+                </div>
+            </div>
+
+            <div class="location-filter" id="locationFilter">
+                <div class="location-filter-label"><i class="fas fa-map-marker-alt"></i> Location</div>
+                <button class="filter-tab active" data-city="bengaluru-east">Bengaluru East <span class="filter-count">3</span></button>
+                <button class="filter-tab" data-city="bengaluru-north">Bengaluru North <span class="filter-count">3</span></button>
+                <button class="filter-tab" data-city="bengaluru-south">Bengaluru South <span class="filter-count">3</span></button>
+                <button class="filter-tab" data-city="bengaluru-west">Bengaluru West <span class="filter-count">3</span></button>
+            </div>
+
+            <div class="properties-grid" id="propertiesGrid">
+                <!-- BENGALURU EAST -->
+                <div class="property-card reveal" data-city="bengaluru-east" data-description="An architectural masterpiece soaring above Koramangala's skyline. Floor-to-ceiling glass walls, a private rooftop infinity pool, Italian marble throughout, and panoramic views of the garden city. Smart home automation, private elevator access, and a dedicated concierge service define ultra-luxury living.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/bengaluru-1.jpg')"></div>
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Koramangala, Bengaluru</div>
+                                <h3 class="property-name">The Obsidian Penthouse</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>4 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>4 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>5,200 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹2.8 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <div class="property-card reveal" data-city="bengaluru-east" data-description="Nestled in Whitefield's most exclusive enclave, this contemporary villa blends tropical modernism with timeless elegance. A landscaped courtyard, temperature-controlled wine cellar, home theatre, and a resort-style pool surrounded by frangipani gardens. Every detail crafted for those who appreciate the extraordinary.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/bengaluru-2.jpg')"></div>
+                        <div class="property-badge">Exclusive</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Whitefield, Bengaluru</div>
+                                <h3 class="property-name">Azure Horizon Villa</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>5 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>6 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>8,400 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹3.5 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <div class="property-card reveal" data-city="bengaluru-east" data-description="A rare find in the heart of Indiranagar, offering the perfect balance of urban convenience and serene luxury. Double-height living spaces, a zen garden, chef's kitchen with Gaggenau appliances, and a private terrace overlooking tree-lined avenues. Where cosmopolitan living meets tranquil sophistication.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/bengaluru-3.jpg')"></div>
+                        <div class="property-badge">New</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Indiranagar, Bengaluru</div>
+                                <h3 class="property-name">Gilded Canopy Residence</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>4 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>5 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>6,800 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹2.4 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <!-- BENGALURU NORTH -->
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-north" data-description="A gated sanctuary in Hebbal's most sought-after enclave. Panoramic lake views, Italian marble flooring, a private rooftop garden, and a temperature-controlled wine cellar. Smart home automation throughout with dedicated concierge and proximity to the international airport make this the crown jewel of North Bengaluru.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/mysuru-1.jpg')"></div>
+                        <div class="property-badge">Premium</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Hebbal, Bengaluru</div>
+                                <h3 class="property-name">The Lake Crest Manor</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>5 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>5 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>7,200 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹1.95 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-north" data-description="Nestled in Yelahanka's emerging luxury corridor, this contemporary villa blends minimalist Scandinavian design with tropical warmth. A landscaped courtyard with a reflection pool, open-plan living, a home theatre, and a private gym. Ideal for families who value space, greenery, and modern convenience.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/mysuru-2.jpg')"></div>
+                        <div class="property-badge">New</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Yelahanka, Bengaluru</div>
+                                <h3 class="property-name">Verdant Grove Villa</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>4 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>4 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>4,800 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹1.45 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-north" data-description="A penthouse retreat in Thanisandra's premium high-rise district. Double-height ceilings, a wraparound terrace with 270-degree skyline views, imported Venetian fixtures, and access to an exclusive residents-only sky lounge. The perfect address for those who live above the ordinary.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/mysuru-3.jpg')"></div>
+                        <div class="property-badge">Exclusive</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Thanisandra, Bengaluru</div>
+                                <h3 class="property-name">Skyline Heights Penthouse</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>3 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>3 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>3,600 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹1.15 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <!-- BENGALURU SOUTH -->
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-south" data-description="A sprawling estate in JP Nagar's most prestigious pocket. Grand double-height entrance, private landscaped garden spanning 3,000 sqft, a home library, climate-controlled art gallery, and a basement entertainment zone. South Bengaluru's answer to old-world luxury with modern indulgence.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/delhi-1.jpg')"></div>
+                        <div class="property-badge">Ultra Luxury</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> JP Nagar, Bengaluru</div>
+                                <h3 class="property-name">The Grand Oakwood Estate</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>6 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>7 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>12,000 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹2.2 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-south" data-description="Tucked away in Banashankari's tree-lined avenues, this heritage-inspired bungalow combines traditional Bengaluru charm with contemporary luxury. Vastu-compliant design, a central courtyard with a tulsi garden, teak-panelled interiors, and a modern chef's kitchen. A legacy home built for generations.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/delhi-2.jpg')"></div>
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Banashankari, Bengaluru</div>
+                                <h3 class="property-name">The Heritage Courtyard</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>5 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>6 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>9,500 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹1.75 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-south" data-description="A contemporary duplex penthouse in the heart of Jayanagar. Rooftop infinity pool overlooking Lalbagh, floor-to-ceiling glass facades, a private elevator, and interiors curated by an award-winning Bengaluru design studio. Where South Bengaluru's cultural soul meets sky-high luxury.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/delhi-3.jpg')"></div>
+                        <div class="property-badge">New</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Jayanagar, Bengaluru</div>
+                                <h3 class="property-name">Lalbagh View Penthouse</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>4 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>5 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>6,200 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹1.55 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <!-- BENGALURU WEST -->
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-west" data-description="A landmark residence in Rajajinagar's most prestigious avenue. Commanding street presence with a private driveway, grand portico entrance, six ensuite bedrooms, a formal dining hall, and a resort-style backyard with pool and gazebo. West Bengaluru's most iconic address for distinguished families.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/mumbai-1.jpg')"></div>
+                        <div class="property-badge">Ultra Luxury</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Rajajinagar, Bengaluru</div>
+                                <h3 class="property-name">The Regent's Villa</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>5 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>6 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>7,800 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹2.6 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-west" data-description="A refined residence in the cultural heart of Malleswaram. Period-style facade with contemporary interiors, handcrafted Chettinad doors, a sunlit reading room, organic kitchen garden, and proximity to the iconic Sankey Tank. For those who seek elegance steeped in Bengaluru's timeless heritage.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/mumbai-2.jpg')"></div>
+                        <div class="property-badge">Exclusive</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Malleswaram, Bengaluru</div>
+                                <h3 class="property-name">Sankey Heritage House</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>4 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>4 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>5,500 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹1.85 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+
+                <div class="property-card reveal filter-hidden" data-city="bengaluru-west" data-description="A modern tower residence in Vijayanagar offering panoramic views of the Bengaluru University campus and surrounding greenery. Open-concept living with a chef's island kitchen, a private terrace garden, dedicated parking for four, and access to a rooftop infinity pool. Contemporary West Bengaluru at its finest.">
+                    <div class="property-img">
+                        <div class="property-img-bg" style="background-image: url('images/mumbai-3.jpg')"></div>
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <div class="property-overlay-content">
+                                <div class="property-location"><i class="fas fa-map-marker-alt"></i> Vijayanagar, Bengaluru</div>
+                                <h3 class="property-name">The Horizon Tower Suite</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-features">
+                            <div class="property-feature"><i class="fas fa-bed"></i><span>6 BHK</span></div>
+                            <div class="property-feature"><i class="fas fa-bath"></i><span>7 Baths</span></div>
+                            <div class="property-feature"><i class="fas fa-vector-square"></i><span>10,200 sqft</span></div>
+                        </div>
+                        <div class="property-bottom">
+                            <div class="property-price">₹3.2 Crore</div>
+                            <a href="#" class="property-cta">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="property-rera"><i class="fas fa-shield-halved"></i> RERA Registered</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCALITY GUIDES + EMI CALCULATOR (combined) -->
+    <section class="locality-emi-section snap-section" id="emi">
+        <div class="container">
+            <div class="locality-header reveal">
+                <div class="section-label">Know Your Neighbourhood</div>
+                <h2 class="section-title">Bengaluru Locality Guides</h2>
+                <p class="section-subtitle">Data-driven insights into the city's most premium residential corridors.</p>
+            </div>
+            <div class="locality-grid">
+                <div class="locality-card reveal">
+                    <div class="locality-card-zone"><i class="fas fa-compass"></i> East Bengaluru</div>
+                    <h3>Koramangala, Whitefield, Indiranagar</h3>
+                    <div class="locality-card-stats">
+                        <div class="locality-stat">Avg. Price/sqft <strong>₹9,500 – ₹14,000</strong></div>
+                        <div class="locality-stat">YoY Appreciation <strong>+12%</strong></div>
+                        <div class="locality-stat">Metro Connectivity <strong>Purple Line</strong></div>
+                    </div>
+                    <div class="locality-card-tags">
+                        <span class="locality-tag">IT Hub</span>
+                        <span class="locality-tag">Nightlife</span>
+                        <span class="locality-tag">Startups</span>
+                    </div>
+                </div>
+                <div class="locality-card reveal">
+                    <div class="locality-card-zone"><i class="fas fa-compass"></i> North Bengaluru</div>
+                    <h3>Hebbal, Yelahanka, Thanisandra</h3>
+                    <div class="locality-card-stats">
+                        <div class="locality-stat">Avg. Price/sqft <strong>₹6,500 – ₹10,000</strong></div>
+                        <div class="locality-stat">YoY Appreciation <strong>+18%</strong></div>
+                        <div class="locality-stat">Airport Distance <strong>15 km</strong></div>
+                    </div>
+                    <div class="locality-card-tags">
+                        <span class="locality-tag">Airport Corridor</span>
+                        <span class="locality-tag">Lake Views</span>
+                        <span class="locality-tag">New Infra</span>
+                    </div>
+                </div>
+                <div class="locality-card reveal">
+                    <div class="locality-card-zone"><i class="fas fa-compass"></i> South Bengaluru</div>
+                    <h3>JP Nagar, Banashankari, Jayanagar</h3>
+                    <div class="locality-card-stats">
+                        <div class="locality-stat">Avg. Price/sqft <strong>₹8,000 – ₹12,500</strong></div>
+                        <div class="locality-stat">YoY Appreciation <strong>+10%</strong></div>
+                        <div class="locality-stat">Metro Connectivity <strong>Green Line</strong></div>
+                    </div>
+                    <div class="locality-card-tags">
+                        <span class="locality-tag">Established</span>
+                        <span class="locality-tag">Schools</span>
+                        <span class="locality-tag">Heritage</span>
+                    </div>
+                </div>
+                <div class="locality-card reveal">
+                    <div class="locality-card-zone"><i class="fas fa-compass"></i> West Bengaluru</div>
+                    <h3>Rajajinagar, Malleswaram, Vijayanagar</h3>
+                    <div class="locality-card-stats">
+                        <div class="locality-stat">Avg. Price/sqft <strong>₹7,500 – ₹11,000</strong></div>
+                        <div class="locality-stat">YoY Appreciation <strong>+9%</strong></div>
+                        <div class="locality-stat">Key Landmark <strong>Sankey Tank</strong></div>
+                    </div>
+                    <div class="locality-card-tags">
+                        <span class="locality-tag">Cultural Hub</span>
+                        <span class="locality-tag">Green Cover</span>
+                        <span class="locality-tag">Temples</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="emi-divider"></div>
+
+            <div class="emi-grid">
+                <div class="emi-form-card reveal">
+                    <h3><i class="fas fa-calculator" style="color:var(--gold);margin-right:8px;"></i> EMI Calculator</h3>
+                    <div class="emi-slider-group">
+                        <div class="emi-slider-label">Loan Amount <span id="loanAmountDisplay">₹1,00,00,000</span></div>
+                        <input type="range" class="emi-slider" id="loanAmount" min="1000000" max="50000000" value="10000000" step="500000">
+                    </div>
+                    <div class="emi-slider-group">
+                        <div class="emi-slider-label">Interest Rate <span id="interestRateDisplay">8.5%</span></div>
+                        <input type="range" class="emi-slider" id="interestRate" min="6" max="14" value="8.5" step="0.1">
+                    </div>
+                    <div class="emi-slider-group">
+                        <div class="emi-slider-label">Loan Tenure <span id="loanTenureDisplay">20 Years</span></div>
+                        <input type="range" class="emi-slider" id="loanTenure" min="5" max="30" value="20" step="1">
+                    </div>
+                </div>
+                <div class="emi-result reveal">
+                    <div class="emi-result-card">
+                        <div class="emi-result-label">Your Monthly EMI</div>
+                        <div class="emi-result-amount" id="emiAmount">₹86,782</div>
+                        <div class="emi-result-sub">Estimated monthly payment</div>
+                        <div class="emi-breakdown">
+                            <div class="emi-breakdown-item">
+                                <div class="emi-breakdown-num" id="totalInterest">₹1.08 Cr</div>
+                                <div class="emi-breakdown-text">Total Interest</div>
+                            </div>
+                            <div class="emi-breakdown-item">
+                                <div class="emi-breakdown-num" id="totalPayment">₹2.08 Cr</div>
+                                <div class="emi-breakdown-text">Total Payment</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about snap-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Left: Co-Founder Profiles -->
+                <div class="about-visual reveal reveal-left">
+                    <div class="about-img-main"></div>
+                    <div class="about-img-accent"></div>
+
+                    <!-- Co-Founders overlay strip -->
+                    <div class="founders-strip">
+                        <div class="founder-card">
+                            <div class="founder-avatar">GG</div>
+                            <div class="founder-info">
+                                <div class="founder-name">Gaurav Gupta</div>
+                                <div class="founder-role">Co-Founder & Market Strategist</div>
+                            </div>
+                        </div>
+                        <div class="founders-divider"></div>
+                        <div class="founder-card">
+                            <div class="founder-avatar">MG</div>
+                            <div class="founder-info">
+                                <div class="founder-name">Mohit Gupta</div>
+                                <div class="founder-role">Co-Founder & Client Relations</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-experience">
+                        <div class="about-experience-num">Trusted by<br>50+ Builders</div>
+                        <div class="about-experience-text">Bengaluru's Most<br>Referred Realty Partner</div>
+                    </div>
+                </div>
+
+                <!-- Right: Compelling Content -->
+                <div class="about-content reveal reveal-right">
+                    <div class="section-label">Meet the Founders</div>
+                    <h2 class="section-title">The Founders Behind<br>Bengaluru's Finest</h2>
+                    <p class="section-subtitle" style="margin-bottom: 10px;">Two names. One unwavering commitment to excellence.</p>
+
+                    <p class="about-text">
+                        <strong>Gaurav Gupta</strong> — a strategist with an instinct for opportunity. With deep roots in Bengaluru's
+                        real estate ecosystem and a reputation forged through high-value closures, Gaurav reads the market
+                        the way most people read a newspaper. Builders trust him because he doesn't just promise results — he
+                        delivers them, consistently and decisively. His ability to identify untapped potential in a
+                        property and position it for maximum impact has made him the go-to advisor for developers across the city.
+                    </p>
+                    <p class="about-text">
+                        <strong>Mohit Gupta</strong> — the man who turns transactions into relationships. A natural communicator
+                        with an MBA-trained discipline and a warmth that puts even the most discerning clients at ease,
+                        Mohit has built a network that spans NRI investors, HNI families, and first-generation entrepreneurs.
+                        His meticulous approach to due diligence and his genuine care for every client's aspirations have
+                        earned ElevateSpace a referral rate that most agencies only dream of.
+                    </p>
+                    <p class="about-text">
+                        Together, Gaurav and Mohit didn't just start a company — they started a movement. What began as a
+                        shared belief that Bengaluru deserves better real estate representation has grown into one of
+                        the city's most sought-after boutique realty firms, trusted equally by builders and buyers alike.
+                    </p>
+
+                    <div class="about-philosophy">
+                        <i class="fas fa-quote-left"></i>
+                        <p>We don't chase deals — we craft legacies. Every property we touch, every handshake we honour,
+                        is a reflection of who we are. When your name is on the line, you don't settle for ordinary.</p>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <div class="about-highlight-text">
+                                <h4>Sell-Out Track Record</h4>
+                                <p>Projects fully sold in 60 days</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="about-highlight-text">
+                                <h4>5,000+ Buyer Network</h4>
+                                <p>Pre-qualified HNI database</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="about-highlight-text">
+                                <h4>360° Marketing Reach</h4>
+                                <p>Digital, print & private showings</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <i class="fas fa-shield-halved"></i>
+                            </div>
+                            <div class="about-highlight-text">
+                                <h4>Full Legal Support</h4>
+                                <p>End-to-end compliance handled</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services snap-section" id="services">
+        <div class="container">
+            <div class="services-header reveal">
+                <div class="section-label">What We Offer</div>
+                <h2 class="section-title">Bespoke Services</h2>
+                <p class="section-subtitle">Tailored expertise for every facet of luxury real estate, from acquisition to lifestyle curation.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Property Acquisition</h3>
+                    <p>Access exclusive off-market listings and pre-launch opportunities tailored to your vision of home.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Premium Sales</h3>
+                    <p>Strategic marketing and private showings to connect your property with qualified, high-net-worth buyers.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-compass"></i>
+                    </div>
+                    <h3>Investment Advisory</h3>
+                    <p>Expert guidance on real estate portfolios, market analysis, and wealth-building through property investment.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Lifestyle Concierge</h3>
+                    <p>From interior design to relocation — comprehensive support for your seamless transition into luxury living.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-building-columns"></i>
+                    </div>
+                    <h3>BBMP Approvals</h3>
+                    <p>End-to-end assistance with BBMP building plan approvals, occupancy certificates, and municipal clearances.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <h3>BWSSB Approvals</h3>
+                    <p>Hassle-free processing of BWSSB water and sewage connection approvals for residential and commercial properties.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-stamp"></i>
+                    </div>
+                    <h3>E-Khata Services</h3>
+                    <p>Complete support for E-Khata registration, property tax transfers, and digital revenue record management in Bengaluru.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>BESCOM Approvals</h3>
+                    <p>Swift processing of BESCOM electrical connections, load enhancements, and meter transfer approvals for your property.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-earth-americas"></i>
+                    </div>
+                    <h3>NRI Rental Management</h3>
+                    <p>Comprehensive rental management for NRI-owned properties — tenant screening, rent collection, maintenance, and compliance.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-scale-balanced"></i>
+                    </div>
+                    <h3>Legal Services</h3>
+                    <p>Expert legal counsel for buyers and sellers — title verification, due diligence, agreement drafting, and registration support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUYING JOURNEY TIMELINE -->
+    <section class="journey-section snap-section">
+        <div class="container">
+            <div class="journey-header reveal">
+                <div class="section-label">Your Path to Ownership</div>
+                <h2 class="section-title">The Buying Journey</h2>
+                <p class="section-subtitle">A transparent, step-by-step process — inquiry to key handover in 60 days.</p>
+            </div>
+            <div class="journey-timeline">
+                <div class="journey-step reveal">
+                    <div class="journey-step-icon"><i class="fas fa-phone-volume"></i></div>
+                    <div>
+                        <div class="journey-step-num">Step 01</div>
+                        <h4>Consultation</h4>
+                        <p>Understand your needs, budget & lifestyle</p>
+                        <span class="journey-step-days">Day 1</span>
+                    </div>
+                </div>
+                <div class="journey-step reveal">
+                    <div class="journey-step-icon"><i class="fas fa-map-location-dot"></i></div>
+                    <div>
+                        <div class="journey-step-num">Step 02</div>
+                        <h4>Site Visits</h4>
+                        <p>Curated property tours across your preferred zones</p>
+                        <span class="journey-step-days">Day 3–7</span>
+                    </div>
+                </div>
+                <div class="journey-step reveal">
+                    <div class="journey-step-icon"><i class="fas fa-list-check"></i></div>
+                    <div>
+                        <div class="journey-step-num">Step 03</div>
+                        <h4>Shortlisting</h4>
+                        <p>Narrow down to 2–3 best-fit properties</p>
+                        <span class="journey-step-days">Day 7–10</span>
+                    </div>
+                </div>
+                <div class="journey-step reveal">
+                    <div class="journey-step-icon"><i class="fas fa-scale-balanced"></i></div>
+                    <div>
+                        <div class="journey-step-num">Step 04</div>
+                        <h4>Legal Verification</h4>
+                        <p>Title check, RERA verification & Khata validation</p>
+                        <span class="journey-step-days">Day 10–20</span>
+                    </div>
+                </div>
+                <div class="journey-step reveal">
+                    <div class="journey-step-icon"><i class="fas fa-building-columns"></i></div>
+                    <div>
+                        <div class="journey-step-num">Step 05</div>
+                        <h4>Loan Approval</h4>
+                        <p>Bank coordination, documentation & sanction</p>
+                        <span class="journey-step-days">Day 15–30</span>
+                    </div>
+                </div>
+                <div class="journey-step reveal">
+                    <div class="journey-step-icon"><i class="fas fa-file-signature"></i></div>
+                    <div>
+                        <div class="journey-step-num">Step 06</div>
+                        <h4>Registration</h4>
+                        <p>Stamp duty payment, sub-registrar & E-Khata</p>
+                        <span class="journey-step-days">Day 30–45</span>
+                    </div>
+                </div>
+                <div class="journey-step reveal">
+                    <div class="journey-step-icon"><i class="fas fa-key"></i></div>
+                    <div>
+                        <div class="journey-step-num">Step 07</div>
+                        <h4>Key Handover</h4>
+                        <p>Final walkthrough, possession & welcome home!</p>
+                        <span class="journey-step-days">Day 45–60</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERIOR DESIGN -->
+    <section class="interior-design snap-section" id="interiors">
+        <div class="interior-bg"></div>
+        <div class="interior-content">
+            <div class="container">
+                <div class="interior-grid">
+                    <div class="interior-info reveal reveal-left">
+                        <div class="section-label">Interior Design Studio</div>
+                        <h2 class="section-title">Spaces That Inspire,<br>Designs That <em>Endure</em></h2>
+                        <p class="section-subtitle">Where architecture meets artistry — transforming spaces into timeless experiences.</p>
+                        <p class="interior-text">
+                            At ElevateSpace Realty, we don't just find you a home — we help you create one.
+                            Our in-house interior design studio, led by acclaimed architect <strong style="color: var(--gold);">Varsha Gupta</strong>,
+                            brings a rare fusion of contemporary elegance and warm functionality to every project.
+                            From minimalist penthouses in Koramangala to opulent villas in Sadashivanagar,
+                            each space is a masterpiece of intention and detail.
+                        </p>
+                        <p class="interior-text">
+                            Whether you're envisioning a complete home transformation, a boutique office fitout,
+                            or curated styling for a premium property listing — Varsha and her team deliver
+                            spaces that leave a lasting impression.
+                        </p>
+
+                        <div class="interior-features">
+                            <div class="interior-feature">
+                                <div class="interior-feature-icon">
+                                    <i class="fas fa-couch"></i>
+                                </div>
+                                <div>
+                                    <h4>Luxury Residences</h4>
+                                    <p>Bespoke home interiors</p>
+                                </div>
+                            </div>
+                            <div class="interior-feature">
+                                <div class="interior-feature-icon">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <div>
+                                    <h4>Commercial Spaces</h4>
+                                    <p>Office & retail design</p>
+                                </div>
+                            </div>
+                            <div class="interior-feature">
+                                <div class="interior-feature-icon">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <div>
+                                    <h4>Custom Styling</h4>
+                                    <p>Mood boards & curation</p>
+                                </div>
+                            </div>
+                            <div class="interior-feature">
+                                <div class="interior-feature-icon">
+                                    <i class="fas fa-drafting-compass"></i>
+                                </div>
+                                <div>
+                                    <h4>Turnkey Execution</h4>
+                                    <p>Design to handover</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary">
+                            Book a Design Consultation
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="architect-showcase reveal reveal-right">
+                        <div class="architect-card">
+                            <div class="architect-corner tl"></div>
+                            <div class="architect-corner br"></div>
+                            <div class="architect-image">
+                                <div class="architect-image-label">
+                                    <i class="fas fa-award"></i> Featured Project
+                                </div>
+                            </div>
+                            <div class="architect-quote">"</div>
+                            <p class="architect-text">
+                                Great design is invisible — it simply feels right. Every space I create
+                                is a conversation between light, form, and the people who live in it.
+                            </p>
+                            <h4 class="architect-name">Varsha Gupta</h4>
+                            <div class="architect-divider"></div>
+                            <div class="architect-title">Lead Architect & Interior Designer</div>
+                            <div class="architect-stats">
+                                <div>
+                                    <div class="architect-stat-num">150+</div>
+                                    <div class="architect-stat-label">Projects</div>
+                                </div>
+                                <div>
+                                    <div class="architect-stat-num">12</div>
+                                    <div class="architect-stat-label">Years Exp.</div>
+                                </div>
+                                <div>
+                                    <div class="architect-stat-num">8</div>
+                                    <div class="architect-stat-label">Awards</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials snap-section" id="testimonials">
+        <div class="container">
+            <div class="testimonials-header reveal">
+                <div class="section-label">Client Stories</div>
+                <h2 class="section-title">Words of Trust</h2>
+                <p class="section-subtitle">Hear from those who have experienced the Elevate Space difference firsthand.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-card-body">
+                        <p class="testimonial-text">
+                            Elevate Space found us a penthouse in Koramangala that exceeded every expectation. Their attention to detail
+                            and understanding of our lifestyle needs was simply extraordinary. A truly bespoke experience.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">RN</div>
+                            <div class="testimonial-author-info">
+                                <div class="testimonial-name">Rajesh Narayan</div>
+                                <div class="testimonial-role">CEO, Narayan Ventures</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-card-body">
+                        <p class="testimonial-text">
+                            Selling our villa in Sadashivanagar through Elevate Space was seamless. They attracted the right buyers through
+                            their exclusive network and negotiated beyond our asking price. Simply world-class service.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">AM</div>
+                            <div class="testimonial-author-info">
+                                <div class="testimonial-name">Ananya Murthy</div>
+                                <div class="testimonial-role">Tech Entrepreneur & Philanthropist</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-card-body">
+                        <p class="testimonial-text">
+                            From our first consultation to the final walkthrough, Elevate Space made us feel like their only
+                            client. Their knowledge of Bengaluru's luxury market and discretion are truly unmatched.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">VK</div>
+                            <div class="testimonial-author-info">
+                                <div class="testimonial-name">Vikram Khanna</div>
+                                <div class="testimonial-role">Chairman, Khanna Industries</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-card-body">
+                        <p class="testimonial-text">
+                            As an NRI investor, I needed a team I could trust implicitly with my property portfolio in Bengaluru.
+                            Elevate Space handled everything — from site visits on my behalf to legal due diligence and registration.
+                            Their transparency and professionalism gave me complete peace of mind from 10,000 miles away.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">SP</div>
+                            <div class="testimonial-author-info">
+                                <div class="testimonial-name">Sanjay Patel</div>
+                                <div class="testimonial-role">NRI Investor, San Francisco</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-card-body">
+                        <p class="testimonial-text">
+                            We partnered with Elevate Space to sell out our 120-unit luxury project in Whitefield, and they
+                            delivered beyond expectations. Their curated buyer network and strategic marketing approach resulted
+                            in 85% sold within the first 45 days. They don't just sell properties — they create demand.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">DR</div>
+                            <div class="testimonial-author-info">
+                                <div class="testimonial-name">Deepa Raghavan</div>
+                                <div class="testimonial-role">Managing Director, Horizon Developers</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonials-controls">
+                <button class="testimonial-btn" id="testimonialPrev"><i class="fas fa-arrow-left"></i></button>
+                <div class="testimonial-dots" id="testimonialDots"></div>
+                <button class="testimonial-btn" id="testimonialNext"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact snap-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="section-label">Get in Touch</div>
+                    <h2 class="section-title">Let's Start a<br>Conversation</h2>
+                    <p class="contact-text">
+                        Whether you're seeking your next residence, looking to sell, or exploring investment
+                        opportunities, our team is ready to assist with the utmost discretion and expertise.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Head Office</h4>
+                                <p>42, Vittal Mallya Road, Level 18<br>Lavelle Road, Bengaluru 560001</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Call Us</h4>
+                                <a href="tel:+919620520440">+91 96205 20440</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Email</h4>
+                                <a href="mailto:gaurav_vin@yahoo.com">gaurav_vin@yahoo.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Office Hours</h4>
+                                <p>Mon – Sat: 10:00 AM – 7:00 PM<br>Sunday: Private viewings by appointment</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form reveal">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" name="first_name" placeholder="First Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" name="last_name" placeholder="Last Name" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" name="email" placeholder="Email@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone</label>
+                                <input type="tel" name="phone" placeholder="Ph. Number">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Interest</label>
+                            <select name="interest">
+                                <option value="">Select your interest</option>
+                                <option>Buying a Property</option>
+                                <option>Selling a Property</option>
+                                <option>Investment Advisory</option>
+                                <option>Schedule a Site Visit</option>
+                                <option>NRI Investment</option>
+                                <option>General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Preferred Visit Date</label>
+                                <input type="date" name="visit_date">
+                            </div>
+                            <div class="form-group">
+                                <label>Preferred Time</label>
+                                <select name="visit_time">
+                                    <option value="">Select time slot</option>
+                                    <option>10:00 AM – 12:00 PM</option>
+                                    <option>12:00 PM – 2:00 PM</option>
+                                    <option>2:00 PM – 4:00 PM</option>
+                                    <option>4:00 PM – 6:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea name="message" placeholder="Tell us about your dream property..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">
+                            Send Inquiry
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER — immersive final card -->
+    <footer class="footer snap-section">
+
+        <!-- Cinematic CTA banner -->
+        <div class="footer-cta">
+            <div class="footer-cta-bg"></div>
+            <div class="footer-cta-particles">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="footer-cta-content">
+                <div class="footer-cta-badge">
+                    <i class="fas fa-gem"></i>
+                    <span>Begin Your Journey</span>
+                </div>
+                <h2>Your Dream Home <em>Awaits</em></h2>
+                <p>Let us guide you to a residence that matches your
+                    <span class="cta-rotating-wrapper">
+                        <span class="cta-rotating-text" id="ctaRotatingText">ambition</span>
+                    </span>. One conversation is all it takes.
+                </p>
+                <div class="footer-cta-actions">
+                    <a href="#contact" class="btn btn-primary">
+                        Schedule a Consultation
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:+919620520440" class="btn btn-outline">
+                        <i class="fas fa-phone"></i>
+                        +91 96205 20440
+                    </a>
+                </div>
+                <div class="footer-cta-stats">
+                    <div class="footer-cta-stat">
+                        <span class="footer-cta-stat-num">100+</span>
+                        <span class="footer-cta-stat-label">Happy Families</span>
+                    </div>
+                    <div class="footer-cta-stat-divider"></div>
+                    <div class="footer-cta-stat">
+                        <span class="footer-cta-stat-num">50+</span>
+                        <span class="footer-cta-stat-label">Builder Partners</span>
+                    </div>
+                    <div class="footer-cta-stat-divider"></div>
+                    <div class="footer-cta-stat">
+                        <span class="footer-cta-stat-num">20+</span>
+                        <span class="footer-cta-stat-label">Cities Covered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer links grid -->
+        <div class="footer-links-section">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#home" class="nav-logo">
+                            <div class="nav-logo-icon">
+                                <img src="Logo1.jpg" alt="Elevate Space Realty Logo">
+                            </div>
+                            <div class="nav-logo-text">
+                                <span>ELEVATE SPACE</span>
+                                <span>Premium Realty</span>
+                            </div>
+                        </a>
+                        <p>
+                            Redefining luxury real estate in Bengaluru since 2023. Co-founded by Gaurav Gupta &amp; Mohit Gupta —
+
+                            trusted by builders, chosen by buyers, driven by excellence.
+                        </p>
+                        <div class="contact-social">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#properties">Properties</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#interiors">Interiors</a></li>
+                            <li><a href="#testimonials">Testimonials</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#services">Property Acquisition</a></li>
+                            <li><a href="#services">Premium Sales</a></li>
+                            <li><a href="#services">Investment Advisory</a></li>
+                            <li><a href="#services">Lifestyle Concierge</a></li>
+                            <li><a href="#services">Property Management</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>Our Cities</h4>
+                        <ul class="footer-links">
+                            <li><a href="#properties">Bengaluru East</a></li>
+                            <li><a href="#properties">Bengaluru North</a></li>
+                            <li><a href="#properties">Bengaluru South</a></li>
+                            <li><a href="#properties">Bengaluru West</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 <a href="#">Elevate Space Realty</a>. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    </div><!-- /.card-stack-wrapper -->
+
+    <!-- DOT NAVIGATION (outside wrapper so position:fixed works) -->
+    <nav class="dot-nav" id="dotNav">
+        <a href="#home" data-label="Home"></a>
+        <a href="#properties" data-label="Properties"></a>
+        <a href="#about" data-label="About"></a>
+        <a href="#services" data-label="Services"></a>
+        <a href="#interiors" data-label="Interiors"></a>
+        <a href="#testimonials" data-label="Testimonials"></a>
+        <a href="#contact" data-label="Contact"></a>
+    </nav>
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/919620520440?text=Hi%2C%20I%27m%20interested%20in%20a%20property%20consultation" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <!-- MOUSE GLOW -->
+    <div class="mouse-glow" id="mouseGlow"></div>
+
+    <!-- PROPERTY DETAIL MODAL -->
+    <div class="property-modal-overlay" id="propertyModal">
+        <div class="property-modal">
+            <button class="property-modal-close" id="propertyModalClose"><i class="fas fa-times"></i></button>
+            <div class="property-modal-img">
+                <img id="modalImg" src="" alt="">
+                <div class="property-modal-img-overlay"></div>
+                <div class="property-modal-badge" id="modalBadge"></div>
+            </div>
+            <div class="property-modal-content">
+                <div class="property-modal-location" id="modalLocation"></div>
+                <h2 class="property-modal-name" id="modalName"></h2>
+                <div class="property-modal-divider"></div>
+                <p class="property-modal-desc" id="modalDesc"></p>
+                <div class="property-modal-features" id="modalFeatures"></div>
+                <div class="property-modal-price" id="modalPrice"></div>
+                <div class="property-rera" style="margin-bottom:16px;"><i class="fas fa-shield-halved"></i> RERA Registered — Karnataka Real Estate Regulatory Authority</div>
+                <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                    <a href="#contact" class="property-modal-cta" id="modalCta">
+                        Schedule Viewing <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="property-modal-cta" style="background:var(--navy);" onclick="document.getElementById('propertyModal').classList.remove('active');document.body.style.overflow='';">
+                        <i class="fas fa-file-pdf"></i> Download Brochure
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- STICKY MOBILE CTA BAR -->
+    <div class="sticky-cta-bar" id="stickyCta">
+        <a href="tel:+919620520440" class="sticky-cta-btn sticky-cta-call">
+            <i class="fas fa-phone-alt"></i> Call Now
+        </a>
+        <a href="#contact" class="sticky-cta-btn sticky-cta-visit">
+            <i class="fas fa-calendar-check"></i> Schedule Visit
+        </a>
+        <a href="https://wa.me/919620520440" target="_blank" class="sticky-cta-btn sticky-cta-wa">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- AS FEATURED IN / PRESS TRUST BAR (placed above footer) -->
+    <section class="press-trust-bar">
+        <div class="container">
+            <div class="press-trust-label">As Recognized By</div>
+            <div class="press-trust-logos">
+                <div class="press-logo"><span>Times of India</span></div>
+                <div class="press-logo"><span>Economic Times</span></div>
+                <div class="press-logo"><span>CREDAI</span></div>
+                <div class="press-logo"><span>NAREDCO</span></div>
+                <div class="press-logo"><span>Housing.com</span></div>
+                <div class="press-logo"><span>99acres</span></div>
+                <div class="press-logo"><span>MagicBricks</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHATBOT WIDGET -->
+    <div class="chatbot-trigger" id="chatbotTrigger">
+        <i class="fas fa-comments"></i>
+        <span class="chatbot-badge">1</span>
+    </div>
+    <div class="chatbot-widget" id="chatbotWidget">
+        <div class="chatbot-header">
+            <div class="chatbot-header-info">
+                <div class="chatbot-avatar">ES</div>
+                <div>
+                    <div class="chatbot-name">Elevate Space</div>
+                    <div class="chatbot-status"><span></span> Online now</div>
+                </div>
+            </div>
+            <button class="chatbot-close" id="chatbotClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="chatbot-msg bot">
+                <p>Welcome to Elevate Space Realty! How can I help you today?</p>
+            </div>
+        </div>
+        <div class="chatbot-options" id="chatbotOptions">
+            <button class="chatbot-opt" data-reply="buy">Looking to Buy</button>
+            <button class="chatbot-opt" data-reply="invest">Investment Query</button>
+            <button class="chatbot-opt" data-reply="visit">Schedule a Visit</button>
+            <button class="chatbot-opt" data-reply="nri">NRI Services</button>
+        </div>
+    </div>
+
+    <!-- SOCIAL MODAL -->
+    <div class="social-modal-overlay" id="socialModal">
+        <div class="social-modal">
+            <div class="social-modal-sparkle">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+            </div>
+            <button class="social-modal-close" id="socialModalClose"><i class="fas fa-times"></i></button>
+            <div class="social-modal-icon" id="socialModalIcon">
+                <i class="fab fa-instagram"></i>
+            </div>
+            <h3>Stay <em>Tuned</em></h3>
+            <div class="social-modal-divider"></div>
+            <p>Something exciting is on its way.<br>We're crafting an experience worth the wait.</p>
+            <div class="social-modal-badge">
+                <i class="fas fa-bolt"></i>
+                Coming Soon
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // ===== SCROLL TO TOP ON REFRESH =====
+        history.scrollRestoration = 'manual';
+        window.scrollTo(0, 0);
+
+        // ===== LOADER =====
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+            }, 2200);
+        });
+
+        // ===== CUSTOM CURSOR =====
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX - 10 + 'px';
+            cursor.style.top = e.clientY - 10 + 'px';
+        });
+
+        document.querySelectorAll('a, button, .property-card, .service-card, .testimonial-card').forEach(el => {
+            el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+            el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+        });
+
+        // ===== NAVBAR SCROLL =====
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ===== HAMBURGER MENU =====
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // ===== SMOOTH SCROLL FOR NAV LINKS =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const href = this.getAttribute('href');
+                // #home should always scroll to the very top of the page
+                if (href === '#home') {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    return;
+                }
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ===== SCROLL REVEAL (triggers when section snaps into view) =====
+        const reveals = document.querySelectorAll('.reveal');
+
+        function checkReveal() {
+            const windowHeight = window.innerHeight;
+            reveals.forEach(el => {
+                const elementTop = el.getBoundingClientRect().top;
+                const revealPoint = 120;
+                if (elementTop < windowHeight - revealPoint) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', checkReveal);
+        window.addEventListener('load', () => {
+            setTimeout(checkReveal, 2300);
+        });
+
+        // ===== ACTIVE NAV LINK ON SCROLL =====
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY + 200;
+            sections.forEach(section => {
+                const top = section.offsetTop;
+                const height = section.offsetHeight;
+                const id = section.getAttribute('id');
+                const link = document.querySelector('.nav-links a[href="#' + id + '"]');
+                if (link) {
+                    if (scrollY >= top && scrollY < top + height) {
+                        link.classList.add('active-link');
+                    } else {
+                        link.classList.remove('active-link');
+                    }
+                }
+            });
+        });
+
+        // ===== LOCATION FILTER =====
+        (function() {
+            const filterBtns = document.querySelectorAll('.filter-tab');
+            const cards = document.querySelectorAll('.property-card[data-city]');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const city = btn.dataset.city;
+
+                    // Update active tab
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    // Filter cards
+                    cards.forEach((card, i) => {
+                        const match = city === 'all' || card.dataset.city === city;
+
+                        if (match) {
+                            card.classList.remove('filter-hidden');
+                            card.classList.add('filter-enter');
+                            card.style.animationDelay = (i * 0.08) + 's';
+                            // Remove animation class after it completes
+                            setTimeout(() => card.classList.remove('filter-enter'), 600);
+                        } else {
+                            card.classList.add('filter-hidden');
+                        }
+                    });
+                });
+            });
+        })();
+
+        // ===== COUNTER ANIMATION =====
+        function animateCounters() {
+            const counters = [
+                { el: document.querySelectorAll('.hero-stat-num')[0], target: 5, prefix: '', suffix: '+', duration: 2000 },
+                { el: document.querySelectorAll('.hero-stat-num')[1], target: 100, prefix: '', suffix: '+', duration: 2000 },
+                { el: document.querySelectorAll('.hero-stat-num')[2], target: 98, prefix: '', suffix: '%', duration: 2000 }
+            ];
+            counters.forEach(c => {
+                if (!c.el) return;
+                c.el.textContent = c.prefix + '0' + c.suffix;
+                let start = null;
+                function step(timestamp) {
+                    if (!start) start = timestamp;
+                    const progress = Math.min((timestamp - start) / c.duration, 1);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    const current = Math.floor(eased * c.target);
+                    c.el.textContent = c.prefix + current + c.suffix;
+                    if (progress < 1) requestAnimationFrame(step);
+                }
+                setTimeout(() => requestAnimationFrame(step), 2400);
+            });
+        }
+        animateCounters();
+
+        // ===== BACK TO TOP BUTTON =====
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 600) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        // ===== FORM SUBMISSION via EmailJS =====
+        // Sends email internally to dhadha.gupta486@gmail.com
+        (function() {
+            emailjs.init('UjvCdU4soopNJRYaS');
+        })();
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const form = this;
+            const btn = form.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+            btn.disabled = true;
+
+            // Build params object matching your EmailJS template variables
+            const params = {
+                first_name: form.first_name.value,
+                last_name:  form.last_name.value,
+                email:      form.email.value,
+                phone:      form.phone.value || 'Not provided',
+                interest:   form.interest.value || 'Not specified',
+                message:    form.message.value || 'No message',
+                to_email:   'dhadha.gupta486@gmail.com'
+            };
+
+            emailjs.send('service_xc67cjo', 'template_rmqbm61', params)
+                .then(function(response) {
+                    console.log('EmailJS SUCCESS:', response.status, response.text);
+                    btn.innerHTML = '<i class="fas fa-check"></i> Sent! Our representative will get back to you.';
+                    btn.style.background = '#2d7d46';
+                    btn.style.letterSpacing = '1px';
+                    btn.style.fontSize = '0.7rem';
+                    form.reset();
+                    setTimeout(function() {
+                        btn.innerHTML = originalText;
+                        btn.style.background = '';
+                        btn.style.letterSpacing = '';
+                        btn.style.fontSize = '';
+                        btn.disabled = false;
+                    }, 5000);
+                }, function(error) {
+                    console.error('EmailJS FAILED:', error);
+                    btn.innerHTML = '<i class="fas fa-times"></i> Failed to send. Please try again.';
+                    btn.style.background = '#c0392b';
+                    btn.style.letterSpacing = '1px';
+                    btn.style.fontSize = '0.7rem';
+                    setTimeout(function() {
+                        btn.innerHTML = originalText;
+                        btn.style.background = '';
+                        btn.style.letterSpacing = '';
+                        btn.style.fontSize = '';
+                        btn.disabled = false;
+                    }, 4000);
+                });
+        });
+
+        // ===== SOCIAL MODAL =====
+        const socialModal = document.getElementById('socialModal');
+        const socialModalIcon = document.getElementById('socialModalIcon');
+        const socialModalClose = document.getElementById('socialModalClose');
+
+        document.querySelectorAll('.contact-social a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const icon = this.querySelector('i');
+                const iconClass = icon.className;
+                socialModalIcon.querySelector('i').className = iconClass;
+                socialModal.classList.add('active');
+            });
+        });
+
+        socialModalClose.addEventListener('click', () => {
+            socialModal.classList.remove('active');
+        });
+
+        socialModal.addEventListener('click', (e) => {
+            if (e.target === socialModal) {
+                socialModal.classList.remove('active');
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && socialModal.classList.contains('active')) {
+                socialModal.classList.remove('active');
+            }
+        });
+
+        // ===== TYPEWRITER EFFECT ON HERO HEADING =====
+        (function() {
+            const heroH1 = document.querySelector('.hero h1');
+            if (!heroH1) return;
+            const originalHTML = heroH1.innerHTML;
+            heroH1.innerHTML = '';
+            heroH1.style.visibility = 'visible';
+
+            function extractTextNodes(html) {
+                const parts = [];
+                const tagRegex = /(<[^>]+>)/g;
+                let lastIndex = 0;
+                let match;
+                while ((match = tagRegex.exec(html)) !== null) {
+                    if (match.index > lastIndex) {
+                        parts.push({ type: 'text', value: html.slice(lastIndex, match.index) });
+                    }
+                    parts.push({ type: 'tag', value: match[1] });
+                    lastIndex = tagRegex.lastIndex;
+                }
+                if (lastIndex < html.length) {
+                    parts.push({ type: 'text', value: html.slice(lastIndex) });
+                }
+                return parts;
+            }
+
+            const parts = extractTextNodes(originalHTML);
+            const allChars = [];
+
+            parts.forEach(p => {
+                if (p.type === 'tag') {
+                    allChars.push({ type: 'tag', value: p.value });
+                } else {
+                    for (let c of p.value) {
+                        allChars.push({ type: 'char', value: c });
+                    }
+                }
+            });
+
+            let built = '';
+            let i = 0;
+            function typeNext() {
+                if (i >= allChars.length) {
+                    heroH1.innerHTML = originalHTML;
+                    return;
+                }
+                if (allChars[i].type === 'tag') {
+                    built += allChars[i].value;
+                    i++;
+                    typeNext();
+                    return;
+                }
+                built += allChars[i].value;
+                heroH1.innerHTML = built + '<span class="typewriter-line"></span>';
+                i++;
+                setTimeout(typeNext, 45);
+            }
+
+            setTimeout(typeNext, 2500);
+        })();
+
+        // ===== STAGGERED REVEAL ON GRIDS =====
+        document.querySelectorAll('.properties-grid, .services-grid, .testimonials-grid, .why-choose-grid').forEach(grid => {
+            const cards = grid.querySelectorAll('.reveal');
+            cards.forEach((card, index) => {
+                card.style.transitionDelay = (index * 0.12) + 's';
+            });
+        });
+
+        // ===== DOT NAVIGATION =====
+        const dotNav = document.getElementById('dotNav');
+        const dotLinks = dotNav.querySelectorAll('a');
+
+        // Show dot nav after loader
+        window.addEventListener('load', () => {
+            setTimeout(() => dotNav.classList.add('visible'), 2400);
+        });
+
+        // Update active dot on scroll
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY + window.innerHeight / 2;
+            const dotSections = document.querySelectorAll('section[id]');
+            dotSections.forEach(section => {
+                const top = section.offsetTop;
+                const height = section.offsetHeight;
+                const id = section.getAttribute('id');
+                const dot = dotNav.querySelector('a[href="#' + id + '"]');
+                if (dot) {
+                    if (scrollY >= top && scrollY < top + height) {
+                        dot.classList.add('active-dot');
+                    } else {
+                        dot.classList.remove('active-dot');
+                    }
+                }
+            });
+        });
+
+        // Dot nav smooth scroll
+        dotLinks.forEach(dot => {
+            dot.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ===== CARD FLIP/PILE SCROLL EFFECT =====
+        const cardSections = document.querySelectorAll('.snap-section');
+        const isMobile = window.matchMedia('(max-width: 768px)').matches;
+
+        // Easing function for smoother transforms
+        function easeOutCubic(t) {
+            return 1 - Math.pow(1 - t, 3);
+        }
+
+        // Add card-fold decoration and pile-peek shadow to each section (except hero)
+        cardSections.forEach((section, i) => {
+            if (!section.classList.contains('hero')) {
+                const fold = document.createElement('div');
+                fold.className = 'card-fold';
+                section.appendChild(fold);
+            }
+
+            // Pile-peek: inner shadow at top edge of each card for depth
+            if (i > 0 && !section.classList.contains('hero')) {
+                const peek = document.createElement('div');
+                peek.className = 'pile-peek-shadow';
+                peek.style.cssText = `
+                    position: absolute;
+                    top: 3px;
+                    left: 0;
+                    right: 0;
+                    height: 40px;
+                    background: linear-gradient(to bottom, rgba(0,0,0,0.06), transparent);
+                    z-index: 9;
+                    pointer-events: none;
+                    border-radius: 18px 18px 0 0;
+                `;
+                section.appendChild(peek);
+            }
+        });
+
+        // Create pile indicator (shows "card X of Y")
+        const pileIndicator = document.createElement('div');
+        pileIndicator.className = 'card-pile-indicator';
+        pileIndicator.innerHTML = '<span class="pile-current">1</span><span class="pile-sep">/</span><span class="pile-total">' + cardSections.length + '</span>';
+        document.body.appendChild(pileIndicator);
+
+        // Inject pile indicator styles
+        const pileStyle = document.createElement('style');
+        pileStyle.textContent = `
+            .card-pile-indicator {
+                position: fixed;
+                bottom: 30px;
+                left: 50%;
+                transform: translateX(-50%);
+                z-index: 999;
+                display: flex;
+                align-items: center;
+                gap: 4px;
+                font-family: 'Raleway', sans-serif;
+                font-size: 0.65rem;
+                font-weight: 600;
+                letter-spacing: 3px;
+                text-transform: uppercase;
+                color: rgba(201, 169, 110, 0.5);
+                background: rgba(10, 22, 40, 0.8);
+                backdrop-filter: blur(12px);
+                padding: 8px 20px;
+                border-radius: 20px;
+                border: 1px solid rgba(201, 169, 110, 0.15);
+                opacity: 0;
+                transition: opacity 0.4s ease, transform 0.4s ease;
+                pointer-events: none;
+            }
+            .card-pile-indicator.visible {
+                opacity: 1;
+            }
+            .card-pile-indicator .pile-current {
+                color: var(--gold);
+                font-size: 0.8rem;
+                min-width: 14px;
+                text-align: center;
+            }
+            .card-pile-indicator .pile-sep {
+                opacity: 0.3;
+            }
+            /* Progress track behind the pile indicator */
+            .card-pile-indicator::before {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                height: 2px;
+                background: linear-gradient(90deg, var(--gold), var(--gold-light));
+                border-radius: 0 0 20px 20px;
+                transition: width 0.3s ease;
+                width: var(--pile-progress, 0%);
+            }
+        `;
+        document.head.appendChild(pileStyle);
+
+        function updateCardStack() {
+            if (isMobile) return;
+
+            const viewH = window.innerHeight;
+            let currentIndex = 0;
+
+            cardSections.forEach((section, index) => {
+                const rect = section.getBoundingClientRect();
+                const sectionTop = rect.top;
+
+                // Track which card is currently "on top" of the pile
+                if (sectionTop <= viewH * 0.5) {
+                    currentIndex = index;
+                }
+
+                // When section is stuck at top and being scrolled past
+                if (sectionTop <= 0 && sectionTop > -viewH) {
+                    const progress = Math.abs(sectionTop) / viewH;
+                    const eased = easeOutCubic(Math.min(progress, 1));
+
+                    // Pile effect: scale down, tilt forward, push into the pile
+                    const scale = 1 - (eased * 0.06);
+                    const rotateX = eased * 2.5;
+                    const translateY = eased * -8;
+                    const translateZ = eased * -60;
+                    const brightness = 1 - (eased * 0.35);
+
+                    // Rounded corners increase as card enters the pile
+                    const borderRadius = 18 + (eased * 12);
+
+                    section.style.transform = `scale(${scale}) rotateX(${rotateX}deg) translateY(${translateY}px) translateZ(${translateZ}px)`;
+                    section.style.filter = `brightness(${brightness})`;
+                    section.style.borderRadius = `${borderRadius}px ${borderRadius}px 0 0`;
+
+                    // Dynamic shadow: deeper as it recedes into pile
+                    const shadowSpread = 30 + (eased * 40);
+                    const shadowOpacity = 0.35 + (eased * 0.2);
+                    section.style.boxShadow = `0 -8px ${shadowSpread}px rgba(0,0,0,${shadowOpacity}), 0 ${eased * 10}px ${eased * 30}px rgba(0,0,0,${eased * 0.15})`;
+
+                } else if (sectionTop > 0 && sectionTop < viewH) {
+                    // Incoming card: slides up from below the pile
+                    const enterRaw = 1 - (sectionTop / viewH);
+                    const enterProgress = easeOutCubic(enterRaw);
+
+                    const enterScale = 0.94 + (enterProgress * 0.06);
+                    const enterRotate = (1 - enterProgress) * -1.5;
+                    const enterTranslateY = (1 - enterProgress) * 15;
+                    const enterBrightness = 0.85 + (enterProgress * 0.15);
+
+                    section.style.transform = `scale(${enterScale}) rotateX(${enterRotate}deg) translateY(${enterTranslateY}px)`;
+                    section.style.filter = `brightness(${enterBrightness})`;
+                    section.style.borderRadius = '18px 18px 0 0';
+                    section.style.boxShadow = `0 -8px 30px rgba(0,0,0,0.35), 0 -2px 8px rgba(0,0,0,0.2)`;
+
+                } else if (sectionTop <= -viewH) {
+                    // Fully in the pile (scrolled past)
+                    section.style.transform = 'scale(0.94) rotateX(2.5deg) translateY(-8px) translateZ(-60px)';
+                    section.style.filter = 'brightness(0.65)';
+                    section.style.borderRadius = '30px 30px 0 0';
+                    section.style.boxShadow = '0 -8px 70px rgba(0,0,0,0.55)';
+
+                } else {
+                    // Not yet in view — reset
+                    section.style.transform = '';
+                    section.style.filter = '';
+                    section.style.borderRadius = section.classList.contains('hero') ? '0' : '18px 18px 0 0';
+                    section.style.boxShadow = '';
+                }
+            });
+
+            // Update pile indicator
+            const pileCurrent = pileIndicator.querySelector('.pile-current');
+            if (pileCurrent) {
+                pileCurrent.textContent = currentIndex + 1;
+            }
+            const progressPercent = ((currentIndex + 1) / cardSections.length) * 100;
+            pileIndicator.style.setProperty('--pile-progress', progressPercent + '%');
+
+            // Show/hide pile indicator
+            if (window.scrollY > 200) {
+                pileIndicator.classList.add('visible');
+            } else {
+                pileIndicator.classList.remove('visible');
+            }
+        }
+
+        if (!isMobile) {
+            window.addEventListener('scroll', updateCardStack, { passive: true });
+            window.addEventListener('load', () => setTimeout(updateCardStack, 2400));
+        }
+
+        // ============================================
+        // PREMIUM ENHANCEMENTS
+        // ============================================
+
+        // ===== 1. SCROLL PROGRESS BAR =====
+        const progressBar = document.createElement('div');
+        progressBar.className = 'scroll-progress';
+        document.body.appendChild(progressBar);
+
+        window.addEventListener('scroll', () => {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrolled = (window.scrollY / docHeight) * 100;
+            progressBar.style.width = scrolled + '%';
+        }, { passive: true });
+
+        // ===== 2. MAGNETIC HOVER ON BUTTONS =====
+        if (!isMobile) {
+            document.querySelectorAll('.btn').forEach(btn => {
+                btn.addEventListener('mousemove', (e) => {
+                    const rect = btn.getBoundingClientRect();
+                    const x = e.clientX - rect.left - rect.width / 2;
+                    const y = e.clientY - rect.top - rect.height / 2;
+                    btn.style.transform = `translate(${x * 0.25}px, ${y * 0.25}px)`;
+                });
+
+                btn.addEventListener('mouseleave', () => {
+                    btn.style.transform = '';
+                });
+            });
+        }
+
+        // ===== 3. MOUSE-TRACKING 3D TILT ON PROPERTY CARDS =====
+        if (!isMobile) {
+            document.querySelectorAll('.property-card').forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = (e.clientX - rect.left) / rect.width;
+                    const y = (e.clientY - rect.top) / rect.height;
+
+                    const tiltX = (y - 0.5) * 12;   // -6 to +6 deg
+                    const tiltY = (x - 0.5) * -12;
+
+                    card.style.transform = `perspective(800px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-6px)`;
+
+                    // Parallax shift on the image
+                    const img = card.querySelector('.property-img-bg');
+                    if (img) {
+                        const shiftX = (x - 0.5) * -15;
+                        const shiftY = (y - 0.5) * -15;
+                        img.style.transform = `scale(1.08) translate(${shiftX}px, ${shiftY}px)`;
+                    }
+                });
+
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = '';
+                    const img = card.querySelector('.property-img-bg');
+                    if (img) {
+                        img.style.transform = '';
+                    }
+                });
+            });
+        }
+
+        // ===== 4. ANIMATED COUNTERS (why-choose stats + footer CTA stats) =====
+        function animateStatCounters() {
+            const statElements = document.querySelectorAll('.why-card-stat, .footer-cta-stat-num');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !entry.target.dataset.counted) {
+                        entry.target.dataset.counted = 'true';
+                        const text = entry.target.textContent.trim();
+
+                        // Parse the number and surrounding text
+                        const match = text.match(/^([^\d]*?)([\d,]+)(.*?)$/);
+                        if (!match) return;
+
+                        const prefix = match[1];
+                        const targetNum = parseInt(match[2].replace(/,/g, ''), 10);
+                        const suffix = match[3];
+                        const duration = 1800;
+                        let start = null;
+
+                        function step(ts) {
+                            if (!start) start = ts;
+                            const progress = Math.min((ts - start) / duration, 1);
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            const current = Math.floor(eased * targetNum);
+                            entry.target.textContent = prefix + current.toLocaleString() + suffix;
+                            if (progress < 1) requestAnimationFrame(step);
+                        }
+
+                        entry.target.textContent = prefix + '0' + suffix;
+                        requestAnimationFrame(step);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            statElements.forEach(el => observer.observe(el));
+        }
+
+        animateStatCounters();
+
+        // ===== 5. CINEMATIC TEXT REVEAL on section titles =====
+        document.querySelectorAll('.section-title').forEach(title => {
+            title.classList.add('reveal-text');
+        });
+
+        document.querySelectorAll('.section-subtitle').forEach(sub => {
+            sub.classList.add('reveal-text-delay');
+        });
+
+        function checkTextReveal() {
+            const viewH = window.innerHeight;
+            document.querySelectorAll('.reveal-text, .reveal-text-delay').forEach(el => {
+                const top = el.getBoundingClientRect().top;
+                if (top < viewH - 80) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', checkTextReveal, { passive: true });
+        window.addEventListener('load', () => setTimeout(checkTextReveal, 2400));
+
+        // ===== 6. GOLD RIPPLE ON BUTTON CLICK =====
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                ripple.className = 'btn-ripple';
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+                ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+                this.appendChild(ripple);
+                ripple.addEventListener('animationend', () => ripple.remove());
+            });
+        });
+
+        // ===== 7. TESTIMONIAL CAROUSEL =====
+        (function() {
+            const cards = document.querySelectorAll('.testimonial-card');
+            const dotsContainer = document.getElementById('testimonialDots');
+            const prevBtn = document.getElementById('testimonialPrev');
+            const nextBtn = document.getElementById('testimonialNext');
+            if (cards.length === 0 || !dotsContainer) return;
+
+            let current = 0;
+            let autoInterval;
+
+            // Create dots
+            cards.forEach((_, i) => {
+                const dot = document.createElement('div');
+                dot.className = 'testimonial-dot' + (i === 0 ? ' active' : '');
+                dot.addEventListener('click', () => goTo(i));
+                dotsContainer.appendChild(dot);
+            });
+
+            function goTo(index) {
+                cards[current].style.opacity = '0';
+                cards[current].style.transform = 'translateY(20px) scale(0.95)';
+                cards[current].style.position = 'absolute';
+                cards[current].style.pointerEvents = 'none';
+
+                current = index;
+
+                cards[current].style.position = 'relative';
+                cards[current].style.pointerEvents = 'auto';
+                setTimeout(() => {
+                    cards[current].style.opacity = '1';
+                    cards[current].style.transform = 'translateY(0) scale(1)';
+                }, 50);
+
+                dotsContainer.querySelectorAll('.testimonial-dot').forEach((d, i) => {
+                    d.classList.toggle('active', i === current);
+                });
+            }
+
+            function next() { goTo((current + 1) % cards.length); }
+            function prev() { goTo((current - 1 + cards.length) % cards.length); }
+
+            // Initialize — show only first card
+            cards.forEach((card, i) => {
+                if (i !== 0) {
+                    card.style.opacity = '0';
+                    card.style.position = 'absolute';
+                    card.style.pointerEvents = 'none';
+                    card.style.transform = 'translateY(20px) scale(0.95)';
+                }
+            });
+
+            // Make grid relative for absolute positioning
+            cards[0].parentElement.style.position = 'relative';
+            cards[0].parentElement.style.minHeight = '280px';
+
+            prevBtn.addEventListener('click', () => { prev(); resetAuto(); });
+            nextBtn.addEventListener('click', () => { next(); resetAuto(); });
+
+            function startAuto() { autoInterval = setInterval(next, 5000); }
+            function resetAuto() { clearInterval(autoInterval); startAuto(); }
+            startAuto();
+        })();
+
+        // ===== 8. MOUSE-FOLLOW RADIAL GLOW =====
+        if (!isMobile) {
+            const glow = document.getElementById('mouseGlow');
+            let glowVisible = false;
+
+            document.addEventListener('mousemove', (e) => {
+                glow.style.left = e.clientX + 'px';
+                glow.style.top = e.clientY + 'px';
+            });
+
+            // Show glow only on dark sections
+            window.addEventListener('scroll', () => {
+                const darkSections = document.querySelectorAll('.hero, .interior-design, .cta-banner, .footer-cta');
+                let onDark = false;
+                darkSections.forEach(section => {
+                    const rect = section.getBoundingClientRect();
+                    if (rect.top < window.innerHeight / 2 && rect.bottom > window.innerHeight / 2) {
+                        onDark = true;
+                    }
+                });
+                if (onDark && !glowVisible) {
+                    glow.classList.add('visible');
+                    glowVisible = true;
+                } else if (!onDark && glowVisible) {
+                    glow.classList.remove('visible');
+                    glowVisible = false;
+                }
+            }, { passive: true });
+        }
+
+        // ===== 9. TEXT SCRAMBLE ON SECTION LABELS =====
+        (function() {
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+            const labels = document.querySelectorAll('.section-label');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !entry.target.dataset.scrambled) {
+                        entry.target.dataset.scrambled = 'true';
+                        const textNode = Array.from(entry.target.childNodes).find(n => n.nodeType === 3 && n.textContent.trim());
+                        if (!textNode) return;
+                        const original = textNode.textContent.trim();
+                        let iteration = 0;
+
+                        const interval = setInterval(() => {
+                            textNode.textContent = ' ' + original.split('').map((char, i) => {
+                                if (char === ' ') return ' ';
+                                if (i < iteration) return original[i];
+                                return chars[Math.floor(Math.random() * 26)];
+                            }).join('');
+                            iteration += 1 / 2;
+                            if (iteration >= original.length) {
+                                textNode.textContent = ' ' + original;
+                                clearInterval(interval);
+                            }
+                        }, 35);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            labels.forEach(l => observer.observe(l));
+        })();
+
+        // ===== EMI CALCULATOR =====
+        (function() {
+            const loanEl = document.getElementById('loanAmount');
+            const rateEl = document.getElementById('interestRate');
+            const tenureEl = document.getElementById('loanTenure');
+            if (!loanEl) return;
+
+            function formatINR(num) {
+                if (num >= 10000000) return '₹' + (num / 10000000).toFixed(2) + ' Cr';
+                if (num >= 100000) return '₹' + (num / 100000).toFixed(1) + ' L';
+                return '₹' + num.toLocaleString('en-IN');
+            }
+
+            function calcEMI() {
+                const P = parseInt(loanEl.value);
+                const r = parseFloat(rateEl.value) / 12 / 100;
+                const n = parseInt(tenureEl.value) * 12;
+                const emi = P * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+                const totalPayment = emi * n;
+                const totalInterest = totalPayment - P;
+
+                document.getElementById('loanAmountDisplay').textContent = formatINR(P);
+                document.getElementById('interestRateDisplay').textContent = rateEl.value + '%';
+                document.getElementById('loanTenureDisplay').textContent = tenureEl.value + ' Years';
+                document.getElementById('emiAmount').textContent = '₹' + Math.round(emi).toLocaleString('en-IN');
+                document.getElementById('totalInterest').textContent = formatINR(Math.round(totalInterest));
+                document.getElementById('totalPayment').textContent = formatINR(Math.round(totalPayment));
+            }
+
+            loanEl.addEventListener('input', calcEMI);
+            rateEl.addEventListener('input', calcEMI);
+            tenureEl.addEventListener('input', calcEMI);
+            calcEMI();
+        })();
+
+        // ===== 10. PROPERTY DETAIL MODAL =====
+        (function() {
+            const modal = document.getElementById('propertyModal');
+            const modalImg = document.getElementById('modalImg');
+            const modalBadge = document.getElementById('modalBadge');
+            const modalLocation = document.getElementById('modalLocation');
+            const modalName = document.getElementById('modalName');
+            const modalDesc = document.getElementById('modalDesc');
+            const modalFeatures = document.getElementById('modalFeatures');
+            const modalPrice = document.getElementById('modalPrice');
+            const modalClose = document.getElementById('propertyModalClose');
+            const modalCta = document.getElementById('modalCta');
+
+            function closeModal() {
+                modal.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            document.querySelectorAll('.property-card').forEach(card => {
+                card.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const bg = card.querySelector('.property-img-bg');
+                    const style = window.getComputedStyle(bg);
+                    const url = style.backgroundImage.replace(/url\(["']?(.*?)["']?\)/, '$1');
+                    const name = card.querySelector('.property-name')?.textContent || '';
+                    const loc = card.querySelector('.property-location')?.textContent || '';
+                    const badge = card.querySelector('.property-badge')?.textContent || '';
+                    const desc = card.dataset.description || '';
+                    const price = card.querySelector('.property-price')?.textContent || '';
+                    const features = card.querySelectorAll('.property-feature');
+
+                    modalImg.src = url;
+                    modalImg.alt = name;
+                    modalBadge.textContent = badge;
+                    modalLocation.innerHTML = '<i class="fas fa-map-marker-alt"></i> ' + loc.replace(/^[\s\uF3C5]*/, '').trim();
+                    modalName.textContent = name;
+                    modalDesc.textContent = desc;
+                    modalPrice.innerHTML = price + '<span>Onwards</span>';
+
+                    modalFeatures.innerHTML = '';
+                    features.forEach(f => {
+                        const icon = f.querySelector('i')?.className || '';
+                        const text = f.querySelector('span')?.textContent || '';
+                        modalFeatures.innerHTML += '<div class="property-modal-feature"><i class="' + icon + '"></i><span>' + text + '</span></div>';
+                    });
+
+                    document.body.style.overflow = 'hidden';
+                    modal.classList.add('active');
+                });
+            });
+
+            modalClose.addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeModal();
+            });
+            modalCta.addEventListener('click', closeModal);
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
+            });
+        })();
+
+        // ===== 11. CTA ROTATING TEXT =====
+        (function() {
+            const el = document.getElementById('ctaRotatingText');
+            if (!el) return;
+            const words = ['ambition', 'lifestyle', 'legacy', 'vision', 'aspiration'];
+            let index = 0;
+
+            setInterval(() => {
+                el.style.transform = 'translateY(-100%)';
+                el.style.opacity = '0';
+
+                setTimeout(() => {
+                    index = (index + 1) % words.length;
+                    el.textContent = words[index];
+                    el.style.transform = 'translateY(100%)';
+                    el.style.opacity = '0';
+
+                    setTimeout(() => {
+                        el.style.transform = 'translateY(0)';
+                        el.style.opacity = '1';
+                    }, 50);
+                }, 400);
+            }, 3000);
+        })();
+
+        // ===== 12. SERVICE CARD 3D TILT =====
+        if (!isMobile) {
+            document.querySelectorAll('.service-card').forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = (e.clientX - rect.left) / rect.width;
+                    const y = (e.clientY - rect.top) / rect.height;
+                    const tiltX = (y - 0.5) * 10;
+                    const tiltY = (x - 0.5) * -10;
+                    card.style.transform = `perspective(600px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-6px)`;
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = '';
+                });
+            });
+        }
+
+        // ===== 13. DIRECTIONAL REVEAL =====
+        function checkDirectionalReveal() {
+            const viewH = window.innerHeight;
+            document.querySelectorAll('.reveal-left, .reveal-right').forEach(el => {
+                if (el.getBoundingClientRect().top < viewH - 100) {
+                    el.classList.add('active');
+                }
+            });
+        }
+        window.addEventListener('scroll', checkDirectionalReveal, { passive: true });
+        window.addEventListener('load', () => setTimeout(checkDirectionalReveal, 2400));
+
+        // ===== 14. SMOOTH ENTRANCE for footer CTA (parallax) =====
+        if (!isMobile) {
+            const footerCta = document.querySelector('.footer-cta-content');
+            if (footerCta) {
+                window.addEventListener('scroll', () => {
+                    const rect = footerCta.getBoundingClientRect();
+                    if (rect.top < window.innerHeight && rect.bottom > 0) {
+                        const progress = 1 - (rect.top / window.innerHeight);
+                        const translateY = (1 - progress) * 30;
+                        const opacity = Math.min(progress * 1.5, 1);
+                        footerCta.style.transform = `translateY(${translateY}px)`;
+                        footerCta.style.opacity = opacity;
+                    }
+                }, { passive: true });
+            }
+        }
+    </script>
+
+    <!-- PREMIUM COUNTER ANIMATION & ENTRANCE EFFECTS -->
+    <script>
+    (function() {
+        // Animated counter for stats
+        function animateCounter(el, target, suffix) {
+            const isPrice = target.includes('Cr') || target.includes('₹');
+            let num = parseFloat(target.replace(/[^0-9.]/g, ''));
+            const duration = 2000;
+            const start = performance.now();
+            const prefix = target.match(/^[₹]/) ? '₹' : '';
+            suffix = suffix || target.replace(/[0-9.]/g, '');
+
+            function tick(now) {
+                const elapsed = now - start;
+                const progress = Math.min(elapsed / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const current = Math.floor(num * eased);
+                el.textContent = prefix + current + suffix;
+                if (progress < 1) requestAnimationFrame(tick);
+                else el.textContent = target;
+            }
+            requestAnimationFrame(tick);
+        }
+
+        // Observe stats and trigger counter
+        const statObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.dataset.counted) {
+                    entry.target.dataset.counted = 'true';
+                    const original = entry.target.textContent;
+                    animateCounter(entry.target, original);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.hero-stat-num, .why-card-stat').forEach(el => {
+            statObserver.observe(el);
+        });
+
+        // Staggered reveal for cards
+        const cardObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, i) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, i * 100);
+                    cardObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.why-card, .service-card, .property-card, .locality-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.7s cubic-bezier(0.23,1,0.32,1), transform 0.7s cubic-bezier(0.23,1,0.32,1)';
+            cardObserver.observe(el);
+        });
+
+        // Smooth magnetic hover for CTA buttons
+        document.querySelectorAll('.btn-primary, .nav-contact').forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = ((e.clientX - rect.left) / rect.width - 0.5) * 8;
+                const y = ((e.clientY - rect.top) / rect.height - 0.5) * 8;
+                btn.style.transform = `translateY(-3px) translate(${x}px, ${y}px)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = '';
+            });
+        });
+    })();
+
+    // ===== SCROLL PROGRESS BAR =====
+    (function() {
+        const bar = document.getElementById('scrollProgress');
+        if (!bar) return;
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement;
+            const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+            bar.style.width = pct + '%';
+        }, { passive: true });
+    })();
+
+    // ===== TYPING EFFECT =====
+    (function() {
+        const el = document.getElementById('typedWord');
+        if (!el) return;
+        const words = ['perfection', 'luxury', 'elegance', 'prestige', 'excellence'];
+        let idx = 0;
+        function typeWord() {
+            const word = words[idx];
+            el.style.borderRight = '2px solid var(--gold)';
+            let i = el.textContent.length;
+            // Erase
+            function erase() {
+                if (i > 0) { el.textContent = word.substring(0, --i); setTimeout(erase, 40); }
+                else { idx = (idx + 1) % words.length; setTimeout(type, 300); }
+            }
+            // Type
+            let j = 0;
+            function type() {
+                const next = words[idx];
+                if (j <= next.length) { el.textContent = next.substring(0, j++); setTimeout(type, 80); }
+                else { el.style.borderRight = '2px solid transparent'; setTimeout(() => { j = 0; i = next.length; erase(); }, 2500); }
+            }
+            setTimeout(erase, 3000);
+        }
+        typeWord();
+    })();
+
+    // ===== 3D TILT ON PROPERTY CARDS =====
+    (function() {
+        document.querySelectorAll('.property-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width;
+                const y = (e.clientY - rect.top) / rect.height;
+                const tiltX = (y - 0.5) * -8;
+                const tiltY = (x - 0.5) * 8;
+                card.style.transform = 'perspective(800px) rotateX(' + tiltX + 'deg) rotateY(' + tiltY + 'deg) translateY(-8px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
+                card.style.transition = 'transform 0.5s cubic-bezier(0.23,1,0.32,1)';
+            });
+            card.addEventListener('mouseenter', () => {
+                card.style.transition = 'transform 0.1s ease';
+            });
+        });
+    })();
+
+    // ===== PARALLAX DEPTH ON HERO =====
+    (function() {
+        const hero = document.querySelector('.hero');
+        const heroBg = document.querySelector('.hero-bg');
+        const heroContent = document.querySelector('.hero-content');
+        const heroStats = document.querySelector('.hero-stats');
+        if (!hero || !heroBg) return;
+        window.addEventListener('scroll', () => {
+            const s = window.scrollY;
+            if (s < window.innerHeight) {
+                heroBg.style.transform = 'translateY(' + (s * 0.4) + 'px) scale(1.1)';
+                if (heroContent) heroContent.style.transform = 'translateY(' + (s * -0.15) + 'px)';
+                if (heroContent) heroContent.style.opacity = Math.max(1 - s / 600, 0);
+                if (heroStats) heroStats.style.transform = 'translateY(' + (s * -0.1) + 'px)';
+            }
+        }, { passive: true });
+    })();
+
+    // ===== MOUSE GLOW ON SECTIONS =====
+    (function() {
+        document.querySelectorAll('.why-choose, .services, .about').forEach(section => {
+            section.addEventListener('mousemove', (e) => {
+                const rect = section.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                section.style.setProperty('--glow-x', x + 'px');
+                section.style.setProperty('--glow-y', y + 'px');
+            });
+        });
+    })();
+
+    // ===== DARK/LIGHT MODE TOGGLE =====
+    (function() {
+        const btn = document.getElementById('themeToggle');
+        const icon = document.getElementById('themeIcon');
+        if (!btn) return;
+        const saved = localStorage.getItem('theme');
+        if (saved === 'light') { document.body.classList.add('light-mode'); icon.className = 'fas fa-moon'; }
+        btn.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            const isLight = document.body.classList.contains('light-mode');
+            icon.className = isLight ? 'fas fa-moon' : 'fas fa-sun';
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        });
+    })();
+
+    // ===== FLOATING GOLD PARTICLES =====
+    (function() {
+        const canvas = document.getElementById('goldParticles');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        let w, h, particles = [];
+        function resize() { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; }
+        resize();
+        window.addEventListener('resize', resize);
+        for (let i = 0; i < 40; i++) {
+            particles.push({ x: Math.random()*w, y: Math.random()*h, r: Math.random()*2.5+0.5, dx: (Math.random()-0.5)*0.3, dy: -Math.random()*0.4-0.1, o: Math.random()*0.5+0.2 });
+        }
+        function draw() {
+            ctx.clearRect(0, 0, w, h);
+            particles.forEach(p => {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+                ctx.fillStyle = 'rgba(201,169,110,' + p.o + ')';
+                ctx.fill();
+                ctx.shadowBlur = 8; ctx.shadowColor = 'rgba(201,169,110,0.3)';
+                p.x += p.dx; p.y += p.dy;
+                if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+                if (p.x < -10 || p.x > w + 10) p.x = Math.random() * w;
+            });
+            ctx.shadowBlur = 0;
+            requestAnimationFrame(draw);
+        }
+        draw();
+    })();
+
+    // ===== CURSOR TRAIL =====
+    (function() {
+        const trail = [];
+        const count = 12;
+        for (let i = 0; i < count; i++) {
+            const dot = document.createElement('div');
+            dot.className = 'trail-dot';
+            dot.style.cssText = 'position:fixed;width:' + (8 - i*0.5) + 'px;height:' + (8 - i*0.5) + 'px;background:rgba(201,169,110,' + (0.6 - i*0.04) + ');border-radius:50%;pointer-events:none;z-index:99998;transition:transform ' + (0.08 + i*0.02) + 's ease;';
+            document.body.appendChild(dot);
+            trail.push({ el: dot, x: 0, y: 0 });
+        }
+        document.addEventListener('mousemove', (e) => {
+            trail[0].x = e.clientX; trail[0].y = e.clientY;
+        });
+        function animate() {
+            for (let i = trail.length - 1; i > 0; i--) {
+                trail[i].x += (trail[i-1].x - trail[i].x) * 0.35;
+                trail[i].y += (trail[i-1].y - trail[i].y) * 0.35;
+            }
+            trail.forEach(t => { t.el.style.transform = 'translate(' + (t.x - 4) + 'px,' + (t.y - 4) + 'px)'; });
+            requestAnimationFrame(animate);
+        }
+        animate();
+    })();
+
+    // ===== CINEMATIC SCROLL REVEAL =====
+    (function() {
+        const revealEls = document.querySelectorAll('.section-title, .section-subtitle, .section-label, .hero-badge, .hero-desc, .about-content, .about-visual, .interiors-content, .interiors-visual, .contact-info, .contact-form-wrap');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('scroll-revealed');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        revealEls.forEach(el => {
+            el.classList.add('scroll-reveal-target');
+            revealObserver.observe(el);
+        });
+    })();
+
+    // ===== STICKY MOBILE CTA BAR =====
+    (function() {
+        const bar = document.getElementById('stickyCta');
+        if (!bar) return;
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const s = window.scrollY;
+            if (s > 600) { bar.classList.add('visible'); } else { bar.classList.remove('visible'); }
+            if (s > lastScroll && s > 1000) { bar.classList.add('hidden'); } else { bar.classList.remove('hidden'); }
+            lastScroll = s;
+        }, { passive: true });
+    })();
+
+    // ===== CHATBOT WIDGET =====
+    (function() {
+        const trigger = document.getElementById('chatbotTrigger');
+        const widget = document.getElementById('chatbotWidget');
+        const closeBtn = document.getElementById('chatbotClose');
+        const body = document.getElementById('chatbotBody');
+        const optionsEl = document.getElementById('chatbotOptions');
+        if (!trigger || !widget) return;
+
+        const flows = {
+            buy: { msg: 'Great! What type of property are you looking for?', opts: [
+                { text: 'Apartment / Flat', reply: 'apt' }, { text: 'Villa / Independent House', reply: 'villa' },
+                { text: 'Penthouse', reply: 'pent' }, { text: 'Plot / Land', reply: 'plot' }
+            ]},
+            invest: { msg: 'Smart choice! What is your investment budget range?', opts: [
+                { text: 'Under 1 Crore', reply: 'lead' }, { text: '1-3 Crore', reply: 'lead' },
+                { text: '3-5 Crore', reply: 'lead' }, { text: '5 Crore+', reply: 'lead' }
+            ]},
+            visit: { msg: 'We would love to show you around! Please share your preferred time.', opts: [
+                { text: 'This Weekend', reply: 'lead' }, { text: 'Next Week', reply: 'lead' },
+                { text: 'Call Me to Discuss', reply: 'lead' }
+            ]},
+            nri: { msg: 'Welcome! We have a dedicated NRI desk. How can we assist?', opts: [
+                { text: 'Property Purchase', reply: 'lead' }, { text: 'Rental Management', reply: 'lead' },
+                { text: 'Legal & Documentation', reply: 'lead' }
+            ]},
+            apt: { msg: 'Excellent! We have premium apartments across Bengaluru. Which zone interests you?', opts: [
+                { text: 'East (Whitefield, ORR)', reply: 'lead' }, { text: 'North (Hebbal, Airport)', reply: 'lead' },
+                { text: 'South (JP Nagar)', reply: 'lead' }, { text: 'Show All', reply: 'lead' }
+            ]},
+            villa: { msg: 'Luxury villas are our specialty! Let me connect you with our villa specialist.', opts: [{ text: 'Connect Now', reply: 'lead' }]},
+            pent: { msg: 'Penthouses with stunning views! We have exclusive listings.', opts: [{ text: 'View Penthouses', reply: 'lead' }]},
+            plot: { msg: 'Plotted developments with great appreciation potential.', opts: [{ text: 'Explore Plots', reply: 'lead' }]},
+            lead: { msg: 'Thank you for your interest! Our team will reach out within 2 hours. You can also call us at +91 9620 520 440 or WhatsApp us directly.', opts: [
+                { text: 'Call Now', reply: 'call' }, { text: 'WhatsApp', reply: 'wa' }
+            ]},
+            call: { msg: 'Redirecting to call...', opts: [] },
+            wa: { msg: 'Opening WhatsApp...', opts: [] }
+        };
+
+        function addMsg(text, isBot) {
+            const div = document.createElement('div');
+            div.className = 'chatbot-msg ' + (isBot ? 'bot' : 'user');
+            div.innerHTML = '<p>' + text + '</p>';
+            body.appendChild(div);
+            body.scrollTop = body.scrollHeight;
+        }
+
+        function showOpts(opts) {
+            optionsEl.innerHTML = '';
+            opts.forEach(o => {
+                const btn = document.createElement('button');
+                btn.className = 'chatbot-opt';
+                btn.textContent = o.text;
+                btn.addEventListener('click', () => handleReply(o.text, o.reply));
+                optionsEl.appendChild(btn);
+            });
+        }
+
+        function handleReply(userText, key) {
+            addMsg(userText, false);
+            if (key === 'call') { window.location.href = 'tel:+919620520440'; return; }
+            if (key === 'wa') { window.open('https://wa.me/919620520440', '_blank'); return; }
+            const flow = flows[key];
+            if (flow) {
+                setTimeout(() => { addMsg(flow.msg, true); showOpts(flow.opts); }, 500);
+            }
+        }
+
+        optionsEl.querySelectorAll('.chatbot-opt').forEach(btn => {
+            btn.addEventListener('click', () => handleReply(btn.textContent, btn.dataset.reply));
+        });
+
+        trigger.addEventListener('click', () => {
+            widget.classList.toggle('open');
+            trigger.querySelector('.chatbot-badge').style.display = 'none';
+        });
+        closeBtn.addEventListener('click', () => widget.classList.remove('open'));
+
+        // Auto-open after 8s
+        setTimeout(() => { if (!widget.classList.contains('open')) trigger.classList.add('pulse'); }, 8000);
+    })();
+
+    // ===== PROPERTY WISHLIST HEARTS =====
+    (function() {
+        const saved = JSON.parse(localStorage.getItem('wishlist') || '[]');
+        document.querySelectorAll('.property-card').forEach((card, i) => {
+            const heart = document.createElement('button');
+            heart.className = 'property-heart' + (saved.includes(i) ? ' liked' : '');
+            heart.innerHTML = '<i class="' + (saved.includes(i) ? 'fas' : 'far') + ' fa-heart"></i>';
+            heart.setAttribute('aria-label', 'Save property');
+            heart.addEventListener('click', (e) => {
+                e.stopPropagation(); e.preventDefault();
+                heart.classList.toggle('liked');
+                const icon = heart.querySelector('i');
+                const isLiked = heart.classList.contains('liked');
+                icon.className = isLiked ? 'fas fa-heart' : 'far fa-heart';
+                const list = JSON.parse(localStorage.getItem('wishlist') || '[]');
+                if (isLiked && !list.includes(i)) list.push(i);
+                else if (!isLiked) { const idx = list.indexOf(i); if (idx > -1) list.splice(idx, 1); }
+                localStorage.setItem('wishlist', JSON.stringify(list));
+                if (isLiked) { heart.style.transform = 'scale(1.4)'; setTimeout(() => heart.style.transform = '', 300); }
+            });
+            const imgEl = card.querySelector('.property-img');
+            if (imgEl) imgEl.appendChild(heart);
+        });
+    })();
+    </script>
+</body>
+</html>
